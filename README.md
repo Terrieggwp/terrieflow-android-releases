@@ -26,7 +26,6 @@
   <a href="assets/screenshots/updates.webp"><img src="assets/screenshots/updates.webp" width="164" alt="Экран обновления с актуальной версией 1.0.0"></a>
 </p>
 
-<p align="center"><sub>На экране выбора маршрута три значения задержки приведены для иллюстрации.</sub></p>
 
 ## Возможности
 
@@ -53,6 +52,6 @@
 
 ## Open Source & Licenses
 
-TerrieFlow Android основан на [RawlineMobile](https://github.com/ttrroyy/RawlineMobile) и [ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid). Код приложения распространяется на условиях [GPL‑3.0](https://www.gnu.org/licenses/gpl-3.0.html). Для сторонних компонентов действуют их собственные лицензии.
+TerrieFlow Android основан на [RawlineMobile](https://github.com/ttrroyy/RawlineMobile). Код приложения распространяется на условиях [GPL‑3.0](https://www.gnu.org/licenses/gpl-3.0.html). Для сторонних компонентов действуют их собственные лицензии.
 
-Полный комплект соответствующих исходников для версии 1.0.0 (`1000001`) ещё не подготовлен. Право на распространение модификаций `fhttp v0.6.8` остаётся неподтверждённым.
+Полный комплект соответствующих исходников для версии 1.0.0 (`1000001`) ещё не подготовлен. 
