@@ -7,25 +7,29 @@
 <p align="center">
   <img src="assets/release-badges.svg" width="324" alt="Stable 1.0.0 · Android 9+ · ARM64">
 </p>
-<p align="center">
-  <a href="https://github.com/Terrieggwp/terrieflow-android-releases/releases/latest"><strong>Скачать для Android</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://terrieflow.shop/">Официальный сайт</a>
-</p>
+<h3 align="center">
+  <a href="https://github.com/Terrieggwp/terrieflow-android-releases/releases/latest">Скачать APK для Android</a>
+</h3>
+<p align="center"><a href="https://terrieflow.shop/">Официальный сайт</a></p>
 
 ## Скриншоты
 
 <p align="center">
-  <a href="assets/screenshots/home-connected.webp"><img src="assets/screenshots/home-connected.webp" width="164" alt="Главный экран с активным VPN"></a>
-  <a href="assets/screenshots/routes.webp"><img src="assets/screenshots/routes.webp" width="164" alt="Выбор страны и режима"></a>
-  <a href="assets/screenshots/quick-connections.webp"><img src="assets/screenshots/quick-connections.webp" width="164" alt="Редактор быстрых подключений"></a>
-</p>
-<p align="center">
-  <a href="assets/screenshots/account.webp"><img src="assets/screenshots/account.webp" width="164" alt="Аккаунт и подписка"></a>
-  <a href="assets/screenshots/settings.webp"><img src="assets/screenshots/settings.webp" width="164" alt="Настройки TerrieFlow"></a>
-  <a href="assets/screenshots/updates.webp"><img src="assets/screenshots/updates.webp" width="164" alt="Экран обновления с актуальной версией 1.0.0"></a>
+  <a href="assets/screenshots/home-connected.webp"><img src="assets/screenshots/home-connected.webp" width="47%" alt="Главный экран с активным VPN"></a>
+  <a href="assets/screenshots/routes.webp"><img src="assets/screenshots/routes.webp" width="47%" alt="Выбор страны и режима"></a>
 </p>
 
+<p align="center">
+  <a href="assets/screenshots/quick-connections.webp"><img src="assets/screenshots/quick-connections.webp" width="47%" alt="Редактор быстрых подключений"></a>
+  <a href="assets/screenshots/account.webp"><img src="assets/screenshots/account.webp" width="47%" alt="Аккаунт и подписка"></a>
+</p>
+
+<p align="center">
+  <a href="assets/screenshots/settings.webp"><img src="assets/screenshots/settings.webp" width="47%" alt="Настройки TerrieFlow"></a>
+  <a href="assets/screenshots/updates.webp"><img src="assets/screenshots/updates.webp" width="47%" alt="Экран обновления с актуальной версией 1.0.0"></a>
+</p>
+
+<p align="center"><sub>На экране выбора маршрута три значения задержки приведены для иллюстрации.</sub></p>
 
 ## Возможности
 
@@ -36,7 +40,7 @@
 - **Исключения из VPN.** Выберите приложения, которым нужен прямой доступ к сети.
 - **Диагностика и обновления.** Проверьте подключение, подготовьте отчёт и проверьте наличие новой версии.
 
-## Download
+## Скачать
 
 **Stable 1.0.0** для **ARM64-v8a**. Проверенная минимальная версия — **Android 9.0**. Клиент распространяется бесплатно.
 
@@ -50,8 +54,8 @@
 
 На реальном устройстве подтверждена проверка актуальности установленной версии 1.0.0 через официальный канал GitHub Releases.
 
-## Open Source & Licenses
+## Исходный код и лицензии
 
-TerrieFlow Android основан на [RawlineMobile](https://github.com/ttrroyy/RawlineMobile). Код приложения распространяется на условиях [GPL‑3.0](https://www.gnu.org/licenses/gpl-3.0.html). Для сторонних компонентов действуют их собственные лицензии.
+TerrieFlow Android основан на [RawlineMobile](https://github.com/ttrroyy/RawlineMobile) и [ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid). Код приложения распространяется на условиях [GPL‑3.0](https://www.gnu.org/licenses/gpl-3.0.html). Для сторонних компонентов действуют их собственные лицензии.
 
-Полный комплект соответствующих исходников для версии 1.0.0 (`1000001`) ещё не подготовлен. 
+Полный комплект соответствующих исходников для версии 1.0.0 (`1000001`) ещё не подготовлен. Право на распространение модификаций `fhttp v0.6.8` остаётся неподтверждённым.
